@@ -1,0 +1,630 @@
+{
+	"rebrandedRetailSubAccountName": {
+		"id": "rebrandedRetailSubAccountName",
+		"col_id": "rebranded_retail_sub_account_name",
+		"col_index": 0,
+		"data_cy": "fldAddFundRebrandedRSA",
+		"type": "string",
+		"sample": "American Century One Choice 2065",
+		"sample_max": "American Century One Choice 2065American Century One Choice 2065American Century One Choice 2065Ameri",
+		"sample_min": "American",
+		"alias": "Rebranded Retail Sub-Account Name",
+		"required": true,
+		"minLength": 10,
+		"maxLength": 100
+	},
+	"underlyingInvestment": {
+		"id": "underlyingInvestment",
+		"col_id": "underlying_investment",
+		"col_index": 1,
+		"data_cy": "fldAddFundUnderlyingFnd",
+		"type": "string",
+		"sample": "American Century One Choice 2065 Portfolio",
+		"sample_max": "American Century One Choice 2065 PortfolioAmerican Century One Choice 2065 PortfolioAmerican Century ",
+		"alias": "Underlying Investment",
+		"required": true,
+		"maxLength": 100
+	},
+	"shareClass": {
+		"id": "shareClass",
+		"col_id": "share_class",
+		"col_index": 3,
+		"data_cy": "fldAddFundShareClass",
+		"type": "dropdown",
+		"sample": "I",
+		"alias": "Share Class",
+		"required": false,
+		"haveDefault": "NA"
+	},
+	"manulifeHouseCategory": {
+		"id": "manulifeHouseCategory",
+		"col_id": "manulife_house_category",
+		"col_index": 4,
+		"data_cy": "fldAddFundMNLHouseCat",
+		"type": "dropdown",
+		"sample": "Target Date",
+		"alias": "Manulife House Category",
+		"required": true
+	},
+	"primaryIndex": {
+		"id": "primaryIndex",
+		"col_id": "primary_index",
+		"col_index": 5,
+		"data_cy": "fldAddFundPriIndex",
+		"type": "dropdown",
+		"sample": "S&P Target Date To 2055",
+		"alias": "Primary Index",
+		"required": true
+	},
+	"secondaryIndex": {
+		"id": "secondaryIndex",
+		"col_id": "secondary_index",
+		"col_index": 6,
+		"data_cy": "fldAddFundSecIndex",
+		"type": "dropdown",
+		"sample": "NA",
+		"alias": "Secondary Index",
+		"haveDefault": "NA",
+		"required": false
+	},
+	"morningstarCategory": {
+		"id": "morningstarCategory",
+		"col_id": "morningstar_category",
+		"col_index": 7,
+		"data_cy": "fldAddFundMStarCat",
+		"type": "dropdown",
+		"sample": "Target-Date 2060+",
+		"alias": "Morningstar Category",
+		"required": true
+	},
+	"riskCategory": {
+		"id": "riskCategory",
+		"col_id": "risk_category",
+		"col_index": 8,
+		"data_cy": "fldAddFundRiskCat",
+		"type": "dropdown",
+		"sample": "Growth",
+		"alias": "Risk Category",
+		"required": true
+	},
+	"rank": {
+		"id": "rank",
+		"col_id": "rank",
+		"col_index": -1,
+		"data_cy": "fldAddNewRank",
+		"type": "dropdown",
+		"comments": "Applicable only for risk category:=Target Risk or manulifeHouseCategory:=GIA",
+		"sample": "",
+		"required": false,
+		"alias": "Rank"
+	},
+	"threeAlphaCodeInvestmentIdUsa": {
+		"id": "threeAlphaCodeInvestmentIdUsa",
+		"col_id": "three_alpha_code_investment_id_usa",
+		"col_index": 9,
+		"data_cy": "fldAddFundThreeAlphaUsa",
+		"type": "string",
+		"sample": "ACL",
+		"sample_min": "AC",
+		"sample_max": "ACLACLACLAC",
+		"sample_space": "A C",
+		"alias": "Investment ID USA",
+		"required": true,
+		"minLength": 3,
+		"maxLength": 10,
+		"noSpaces": true
+	},
+	"threeAlphaCodeInvestmentIdNy": {
+		"id": "threeAlphaCodeInvestmentIdNy",
+		"col_id": "three_alpha_code_investment_id_ny",
+		"col_index": 10,
+		"data_cy": "fldAddFundThreeAlphaNy",
+		"type": "string",
+		"sample": "NDY",
+		"sample_min": "ND",
+		"sample_max": "NDYNDYNDYND",
+		"sample_space": "N D",
+		"alias": "Investment ID NY",
+		"required": true,
+		"minLength": 3,
+		"maxLength": 10,
+		"noSpaces": true
+	},
+	"fundManagerName": {
+		"id": "fundManagerName",
+		"col_id": "fund_manager_name",
+		"col_index": 2,
+		"data_cy": "fldAddFundFundMngrName",
+		"type": "dropdown",
+		"sample": "American Century",
+		"sample_index": "1",
+		"alias": "Sub-Adviser/Fund Manager",
+		"required": false,
+		"haveDefault": "NA"
+	},
+	"ticker": {
+		"id": "ticker",
+		"col_id": "ticker",
+		"col_index": 11,
+		"data_cy": "fldAddNewTicker",
+		"type": "string",
+		"sample": "ARGNX",
+		"sample_max": "ARGNX1",
+		"alias": "Ticker",
+		"maxLength": 5
+	},
+	"secid": {
+		"id": "secid",
+		"col_id": "secid",
+		"col_index": 12,
+		"data_cy": "fldAddNewSecId",
+		"type": "string",
+		"sample": "F00000W1TS1",
+		"sample_max": "F00000W1TS1F00000W1TS1F00000W1TS1F00000W1TS1F00000W1TS1F00000W1TS1F00000W1TS1F00000W1TS1F00000W1TS1F0",
+		"alias": "SECIDs",
+		"maxLength": 100
+	},
+	"cusipNumberUsaOnly": {
+		"id": "cusipNumberUsaOnly",
+		"col_id": "cusip_number_usa_only",
+		"col_index": 13,
+		"data_cy": "fldAddNewCusipUSA",
+		"type": "string",
+		"sample": "02507F183",
+		"sample_max": "02507F1831",
+		"alias": "CUSIP # (USA only)",
+		"maxLength": 9
+	},
+	"subAccountDateUsa": {
+		"id": "subAccountDateUsa",
+		"col_id": "sub_account_date_usa",
+		"col_index": 14,
+		"data_cy": "fldAddNewSubAcntDateUsa",
+		"type": "date",
+		"sample": "2016-06-10",
+		"alias": "US Sub Account Date"
+	},
+	"subAccountDateNy": {
+		"id": "subAccountDateNy",
+		"col_id": "sub_account_date_ny",
+		"col_index": 15,
+		"data_cy": "fldAddNewSubAcntDateNy",
+		"type": "date",
+		"sample": "2016-06-10",
+		"alias": "NY Sub Account Date"
+	},
+	"underlyingDate": {
+		"id": "underlyingDate",
+		"col_id": "underlying_date",
+		"col_index": 16,
+		"data_cy": "fldAddNewUnderlyingDate",
+		"type": "date",
+		"sample": "2015-09-30",
+		"alias": "Underlying Date"
+	},
+	"fundManagerCode": {
+		"id": "fundManagerCode",
+		"col_id": "fund_manager_code",
+		"col_index": 18,
+		"data_cy": "fldAddFundFundMngrCode",
+		"type": "dropdown",
+		"haveDefault": "M57",
+		"required": false,
+		"defaultNA_HOLD": true
+	},
+	"fundManagerShortName": {
+		"id": "fundManagerShortName",
+		"col_id": "fund_manager_shortname",
+		"col_index": 17,
+		"data_cy": "fldAddFundFundMngrShortName",
+		"type": "dropdown",
+		"sample": "American Century",
+		"haveDefault": "NA",
+		"alias": "Manager Short Name",
+		"required": false,
+		"defaultNA": true
+	},
+	"tenCharacterCodeUsaNy": {
+		"id": "tenCharacterCodeUsaNy",
+		"col_id": "ten_character_code_usa_ny",
+		"col_index": 19,
+		"data_cy": "fldAddNewTenChrCodeUsaNy",
+		"type": "string",
+		"sample": "AC 2065",
+		"sample_max": "AC 2065AC 2",
+		"alias": "10 Character Code (USA/NY)",
+		"required": true,
+		"maxLength": 10
+	},
+	"thirtyCharacterWebNameUsaNy": {
+		"id": "thirtyCharacterWebNameUsaNy",
+		"col_id": "thirty_character_web_name_usa_ny",
+		"col_index": 20,
+		"data_cy": "fldAddNewThirtyChrWebUsaNy",
+		"type": "string",
+		"sample": "American Century 2065",
+		"sample_max": "American Century 2065American C",
+		"alias": "30 Character Name/Web Name (USA/NY)",
+		"required": true,
+		"maxLength": 30
+	},
+	"threeDigitNumericCodeNy": {
+		"id": "threeDigitNumericCodeNy",
+		"col_id": "three_digit_numeric_code_ny",
+		"col_index": 22,
+		"data_cy": "fldAddNewThreeDigitNumNy",
+		"type": "string",
+		"sample": "430",
+		"alias": "3 Digit Numeric Code NY",
+		"required": true
+	},
+	"threeDigitNumericCodeUsa": {
+		"id": "threeDigitNumericCodeUsa",
+		"col_id": "three_digit_numeric_code_usa",
+		"col_index": 21,
+		"data_cy": "fldAddNewThreeDigitNumUsa",
+		"type": "string",
+		"sample": "430",
+		"alias": "3 Digit Numeric Code USA",
+		"required": true
+	},
+	"minDate": {
+		"id": "minDate",
+		"col_id": "min_date",
+		"col_index": 23,
+		"data_cy": "fldAddNewMinDate",
+		"type": "date",
+		"sample": "2063-01-01",
+		"alias": "Min Date"
+	},
+	"maxDate": {
+		"id": "maxDate",
+		"col_id": "max_date",
+		"col_index": 24,
+		"data_cy": "fldAddNewMaxDate",
+		"type": "date",
+		"sample": "2067-12-31",
+		"alias": "Max Date"
+	},
+	"familyCode": {
+		"id": "familyCode",
+		"col_id": "family_code",
+		"col_index": 56,
+		"data_cy": "fldAddNewFamilyCode",
+		"type": "dropdown",
+		"sample": "AM",
+		"alias": "Family Code"
+	},
+	"competingFund": {
+		"id": "competingFund",
+		"col_id": "competing_fund",
+		"col_index": 30,
+		"data_cy": "fldAddNewCompetingFund",
+		"type": "checkbox",
+		"sample": "",
+		"alias": "Competing Fund"
+	},
+	"nmlSelector": {
+		"id": "nmlSelector",
+		"col_id": "nml_selector",
+		"col_index": 31,
+		"data_cy": "fldAddNewNmlSelector",
+		"type": "dropdown",
+		"sample": "Hybrid",
+		"alias": "NML Selector",
+		"required": true
+	},
+	"fsw": {
+		"id": "fsw",
+		"col_id": "fsw",
+		"col_index": 26,
+		"data_cy": "fldAddNewFSW",
+		"type": "dropdown",
+		"sample": "LC",
+		"alias": "FSW",
+		"required": true
+	},
+	"retailSubAdvised": {
+		"id": "retailSubAdvised",
+		"col_id": "retail_sub_advised",
+		"col_index": 25,
+		"data_cy": "fldAddNewRetailSubAdvised",
+		"type": "dropdown",
+		"sample": "Retail",
+		"alias": "Retail/Sub-advised",
+		"required": true
+	},
+	"raymondJames": {
+		"id": "raymondJames",
+		"col_id": "raymond_james",
+		"col_index": 55,
+		"data_cy": "fldAddFundRaymondJames",
+		"type": "radio",
+		"sample": "Y",
+		"alias": "Raymond James"
+	},
+	"esgFund": {
+		"id": "esgFund",
+		"col_id": "esg_fund",
+		"col_index": 34,
+		"data_cy": "fldAddNewEsgFund",
+		"type": "radio",
+		"sample": "N",
+		"alias": "ESG Fund",
+		"required": true
+	},
+	"qdia": {
+		"id": "qdia",
+		"col_id": "qdia",
+		"col_index": 27,
+		"data_cy": "fldAddNewQDIA",
+		"type": "radio",
+		"sample": "Y",
+		"alias": "QDIA",
+		"required": true
+	},
+	"merrillLynchApproved": {
+		"id": "merrillLynchApproved",
+		"col_id": "merrill_lynch_approved",
+		"col_index": 32,
+		"data_cy": "fldAddNewMerillLyncAprvd",
+		"type": "radio",
+		"sample": "Y",
+		"alias": "Merrill Lynch Approved"
+	},
+	"wilshireApproved": {
+		"id": "wilshireApproved",
+		"col_id": "wilshire_approved",
+		"col_index": 33,
+		"data_cy": "fldAddNewWilshireAprved",
+		"type": "radio",
+		"sample": "Y",
+		"alias": "Wilshire Approved"
+	},
+	"closedToNewBusiness": {
+		"id": "closedToNewBusiness",
+		"col_id": "closed_to_new_business",
+		"col_index": 28,
+		"data_cy": "fldAddNewClosedToNewBus",
+		"type": "radio",
+		"sample": "",
+		"alias": "Closed to New Business"
+	},
+	"closedToNewBusinessDate": {
+		"id": "closedToNewBusinessDate",
+		"col_id": "closed_to_new_business_date",
+		"col_index": 29,
+		"data_cy": "fldAddNewClosedToNewBusDate",
+		"type": "date",
+		"sample": "",
+		"alias": "Closed to New Business Date"
+	},
+	"amc": {
+		"id": "amc",
+		"col_id": "amc",
+		"col_index": 35,
+		"data_cy": "fldAddNewAmc",
+		"type": "string",
+		"sample": "0.45",
+		"alias": "AMC(%)"
+	},
+	"sta": {
+		"id": "sta",
+		"col_id": "sta",
+		"col_index": 36,
+		"data_cy": "fldAddNewSTA",
+		"type": "string",
+		"sample": "0.15",
+		"alias": "STA(%)"
+	},
+	"twelveBOne": {
+		"id": "twelveBOne",
+		"col_id": "twelve_b_one",
+		"col_index": 37,
+		"data_cy": "fldAddNewTwelveBOne",
+		"type": "string",
+		"sample": "0.00",
+		"alias": "12b1 (%)"
+	},
+	"otherRevenueCombined": {
+		"id": "otherRevenueCombined",
+		"col_id": "other_revenue_combined",
+		"col_index": 38,
+		"data_cy": "fldAddNewOtherRevCombined",
+		"type": "string",
+		"sample": "0.00",
+		"alias": "Other & Other Revenue Combined(%)"
+	},
+	"subAdvisory": {
+		"id": "subAdvisory",
+		"col_id": "sub_advisory",
+		"col_index": 39,
+		"data_cy": "fldAddNewSubAdvisory",
+		"type": "string",
+		"sample": "0.00",
+		"alias": "Sub-advisory (%)"
+	},
+	"retailVentureSelectorUsa": {
+		"id": "retailVentureSelectorUsa",
+		"col_id": "retail_venture_usa",
+		"col_index": 40,
+		"data_cy": "fldAddNewRetailVentureSelUsa",
+		"type": "dropdown",
+		"sample": "B",
+		"alias": "Retail/Venture Selector (USA)",
+		"required": true
+	},
+	"retailVentureSelectorNy": {
+		"id": "retailVentureSelectorNy",
+		"col_id": "retail_venture_ny",
+		"col_index": 41,
+		"data_cy": "fldAddNewRetailVentureSelNy",
+		"type": "dropdown",
+		"sample": "B",
+		"alias": "Retail/Venture Selector (NY)",
+		"required": true
+	},
+	"passiveOptions": {
+		"id": "passiveOptions",
+		"col_id": "passive_options",
+		"col_index": 42,
+		"data_cy": "fldAddNewPassiveOptions",
+		"type": "radio",
+		"sample": "N",
+		"alias": "Passive Options",
+		"required": true
+	},
+	"jhOwnedAndManaged": {
+		"id": "jhOwnedAndManaged",
+		"col_id": "jh_owned_and_managed",
+		"col_index": 43,
+		"data_cy": "fldAddNewJhOwnedAndMngd",
+		"type": "radio",
+		"sample": "N",
+		"alias": "JH Owned & Managed",
+		"required": true
+	},
+	"affiliation": {
+		"id": "affiliation",
+		"col_id": "affiliation",
+		"col_index": 44,
+		"data_cy": "fldAddNewAffiliation",
+		"type": "radio",
+		"sample": "N",
+		"alias": "Affiliation",
+		"required": true
+	},
+	"fundNameSpanish": {
+		"id": "fundNameSpanish",
+		"col_id": "fund_name_spanish",
+		"col_index": 45,
+		"data_cy": "fldAddNewFundNameSpanish",
+		"type": "string",
+		"sample": "One Choice de American Century 2065",
+		"sample_max": "One Choice de American Century 2065One Choice de American Century 2065One Choice de American Century 2065One Choice de American Century 2065One Choice de American Century 2065One Choice de American Century 2065One Choice de American Century 2065One Choice ",
+		"alias": "Fund Name Spanish",
+		"maxLength": 255
+	},
+	"underlyingInvestmentSpanish": {
+		"id": "underlyingInvestmentSpanish",
+		"col_id": "underlying_investment_spanish",
+		"col_index": 46,
+		"data_cy": "fldAddNewUnderlyingInvSpanish",
+		"type": "string",
+		"sample": "Cartera One Choice de American Century 2065",
+		"sample_max": "Cartera One Choice de American Century 2065Cartera One Choice de American Century 2065Cartera One Choice de American Century 2065Cartera One Choice de American Century 2065Cartera One Choice de American Century 2065Cartera One Choice de American Century 20",
+		"alias": "Underlying Investment Spanish",
+		"maxLength": 255
+	},
+	"assetClassEnglishName": {
+		"id": "assetClassEnglishName",
+		"col_id": "english_name",
+		"col_index": 47,
+		"data_cy": "fldAddNewAssetClsEnglishName",
+		"type": "dropdown",
+		"sample": "Target Date",
+		"sample_index": "1",
+		"alias": "English Asset Class",
+		"required": true
+	},
+	"assetClassSpanishName": {
+		"id": "assetClassSpanishName",
+		"col_id": "spanish_name",
+		"col_index": 48,
+		"data_cy": "fldAddNewAssetClsSpanishName",
+		"type": "dropdown",
+		"sample": "Fetch Objectivo",
+		"sample_index": "1",
+		"required": true
+	},
+	"assetMatrix": {
+		"id": "assetMatrix",
+		"col_id": "asset_matrix",
+		"col_index": 49,
+		"data_cy": "fldAddNewAssetMatrix",
+		"type": "dropdown",
+		"sample": "1 Matrix",
+		"alias": "Asset Matrix",
+		"required": true
+	},
+	"icwebCategory": {
+		"id": "icwebCategory",
+		"col_id": "icweb_category",
+		"col_index": 53,
+		"data_cy": "fldAddNewIcWebCat",
+		"type": "dropdown",
+		"sample": "Target-Date 2060+",
+		"alias": "ICWeb Category",
+		"required": true
+	},
+	"fredomCategory": {
+		"id": "fredomCategory",
+		"col_id": "fredom_category",
+		"col_index": 54,
+		"data_cy": "fldAddNewFredomCat",
+		"type": "dropdown",
+		"sample": "RET",
+		"alias": "Fredom Category",
+		"haveDefault": "NA"
+	},
+	"jhiFundCode": {
+		"id": "jhiFundCode",
+		"col_id": "jhi_fund_code",
+		"col_index": 57,
+		"data_cy": "fldAddNewJhiFundCode",
+		"type": "string",
+		"sample": "2XYZ",
+		"sample_max": "2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XYZ2XY",
+		"alias": "JHI Fund Code",
+		"maxLength": 150
+	},
+	"rpsFundCodeUsa": {
+		"id": "rpsFundCodeUsa",
+		"col_id": "rps_fund_code_usa",
+		"col_index": 58,
+		"data_cy": "fldAddNewRpsFundCodeUsa",
+		"type": "string",
+		"sample": "E369",
+		"sample_max": "E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E369E36",
+		"alias": "RPS Fund Code",
+		"maxLength": 150
+	},
+	"rpsFundCodeNy": {
+		"id": "rpsFundCodeNy",
+		"col_id": "rps_fund_code_ny",
+		"col_index": 59,
+		"data_cy": "fldAddNewRpsFundCodeNy",
+		"type": "string",
+		"sample": "D369",
+		"sample_max": "D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D369D36",
+		"alias": "RPS Fund Code NY",
+		"maxLength": 150
+	},
+	"merrillLynchCovered": {
+		"id": "merrillLynchCovered",
+		"col_id": "merrill_lynch_covered",
+		"col_index": 60,
+		"data_cy": "fldAddNewMerrillLynchCovered",
+		"type": "radio",
+		"sample": "Y",
+		"alias": "Merrill Lynch Covered"
+	},
+	"chadsRisk" : {
+		"id": "chadsRisk",
+		"col_id": "chads_risk",
+		"col_index": 50,
+		"alias": "Chad's Risk"
+	},
+    "withdrawalSortOrder": {
+		"id": "withdrawalSortOrder",
+		"col_id": "withdrawal_sort_order",
+		"col_index": 51,
+		"alias": "Withdrawal Sort Order"
+	},
+    "assetClassRiskOrder": {
+		"id": "assetClassRiskOrder",
+		"col_id": "asset_class_risk_order",
+		"col_index": 52,
+		"alias": "Asset Class Risk Order"
+	}
+}

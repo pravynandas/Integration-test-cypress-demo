@@ -1,0 +1,264 @@
+{
+    "response": {
+        "categories": [
+            {
+                "picklist_id": 113,
+                "name": "Guaranteed Accounts",
+                "code": "GIA",
+                "test_order_number": 1
+            },
+            {
+                "picklist_id": 114,
+                "name": "Balanced",
+                "code": "BAL",
+                "test_order_number": 16
+            },
+            {
+                "picklist_id": 115,
+                "name": "Large Cap Value",
+                "code": "LCV",
+                "test_order_number": 2
+            },
+            {
+                "picklist_id": 116,
+                "name": "Global Long Term Fixed Income",
+                "code": "GLT",
+                "test_order_number": 29
+            },
+            {
+                "picklist_id": 117,
+                "name": "Low Quality Intermediate Term Fixed Income",
+                "code": "LIT",
+                "test_order_number": 25
+            },
+            {
+                "picklist_id": 118,
+                "name": "Large Cap Growth",
+                "code": "LCG",
+                "test_order_number": 4
+            },
+            {
+                "picklist_id": 119,
+                "name": "Medium Quality Intermediate Term Fixed Income",
+                "code": "MIT",
+                "test_order_number": 24
+            },
+            {
+                "picklist_id": 120,
+                "name": "International/Global Growth",
+                "code": "IGG",
+                "test_order_number": 13
+            },
+            {
+                "picklist_id": 121,
+                "name": "Small Cap Value",
+                "code": "SCV",
+                "test_order_number": 8
+            },
+            {
+                "picklist_id": 122,
+                "name": "Target Date",
+                "code": "TD",
+                "test_order_number": 17
+            },
+            {
+                "picklist_id": 123,
+                "name": "Specialty",
+                "code": "SPL",
+                "test_order_number": 14
+            },
+            {
+                "picklist_id": 124,
+                "name": "Large Cap Blend",
+                "code": "LCB",
+                "test_order_number": 3
+            },
+            {
+                "picklist_id": 125,
+                "name": "High Quality Intermediate Term Fixed Income",
+                "code": "HIT",
+                "test_order_number": 23
+            },
+            {
+                "picklist_id": 126,
+                "name": "International/Global Blend",
+                "code": "IGB",
+                "test_order_number": 12
+            },
+            {
+                "picklist_id": 127,
+                "name": "Target Risk",
+                "code": "TR",
+                "test_order_number": 18
+            },
+            {
+                "picklist_id": 128,
+                "name": "Mid Cap Value",
+                "code": "MCV",
+                "test_order_number": 5
+            },
+            {
+                "picklist_id": 129,
+                "name": "Mid Cap Growth",
+                "code": "MCG",
+                "test_order_number": 7
+            },
+            {
+                "picklist_id": 130,
+                "name": "Sector",
+                "code": "SEC",
+                "test_order_number": 15
+            },
+            {
+                "picklist_id": 131,
+                "name": "Small Cap Growth",
+                "code": "SCG",
+                "test_order_number": 10
+            },
+            {
+                "picklist_id": 132,
+                "name": "Low Quality Short Term Fixed Income",
+                "code": "LST",
+                "test_order_number": 21
+            },
+            {
+                "picklist_id": 133,
+                "name": "Mid Cap Blend",
+                "code": "MCB",
+                "test_order_number": 6
+            },
+            {
+                "picklist_id": 134,
+                "name": "High Quality Short Term Fixed Income",
+                "code": "HST",
+                "test_order_number": 19
+            },
+            {
+                "picklist_id": 135,
+                "name": "International/Global Value",
+                "code": "IGV",
+                "test_order_number": 11
+            },
+            {
+                "picklist_id": 136,
+                "name": "Medium Quality Short Term Fixed Income",
+                "code": "MST",
+                "test_order_number": 20
+            },
+            {
+                "picklist_id": 137,
+                "name": "Global Intermediate Term Fixed Income",
+                "code": "GIT",
+                "test_order_number": 26
+            },
+            {
+                "picklist_id": 139,
+                "name": "Small Cap Blend",
+                "code": "SCB",
+                "test_order_number": 9
+            },
+            {
+                "picklist_id": 140,
+                "name": "High Quality Long Term Fixed Income",
+                "code": "HLT",
+                "test_order_number": 27
+            },
+            {
+                "picklist_id": 141,
+                "name": "Global Short Term Fixed Income",
+                "code": "GST",
+                "test_order_number": 22
+            },
+            {
+                "picklist_id": 142,
+                "name": "Medium Quality Long Term Fixed Income",
+                "code": "MLT",
+                "test_order_number": 28
+            },
+            {
+                "picklist_id": 480,
+                "name": "G.I.F.L V3",
+                "code": "GIFL_V3",
+                "test_order_number": 30
+            }
+        ],
+        "td_family_codes": [
+            {
+                "code": "TDRT",
+                "test_order_number": 1
+            },
+            {
+                "code": "TD10",
+                "test_order_number": 2
+            },
+            {
+                "code": "TD15",
+                "test_order_number": 3
+            },
+            {
+                "code": "TD20",
+                "test_order_number": 4
+            },
+            {
+                "code": "TD25",
+                "test_order_number": 5
+            },
+            {
+                "code": "TD30",
+                "test_order_number": 6
+            },
+            {
+                "code": "TD35",
+                "test_order_number": 7
+            },
+            {
+                "code": "TD40",
+                "test_order_number": 8
+            },
+            {
+                "code": "TD45",
+                "test_order_number": 9
+            },
+            {
+                "code": "TD50",
+                "test_order_number": 10
+            },
+            {
+                "code": "TD55",
+                "test_order_number": 11
+            },
+            {
+                "code": "TD60",
+                "test_order_number": 12
+            }
+        ],
+        "tr_family_codes": [
+            {
+                "code": "AG",
+                "test_order_number": 1
+            },
+            {
+                "code": "GR",
+                "test_order_number": 2
+            },
+            {
+                "code": "GI",
+                "test_order_number": 3
+            },
+            {
+                "code": "IN",
+                "test_order_number": 4
+            },
+            {
+                "code": "CO",
+                "test_order_number": 5
+            }
+        ],
+        "gifl_v3_family_codes": [
+            {
+                "code": "V3",
+                "test_order_number": 1
+            }
+        ]
+    }
+}

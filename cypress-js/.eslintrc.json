@@ -1,0 +1,20 @@
+{
+  "plugins": [
+    "cypress",
+    "chai-friendly"
+  ],
+  "rules": {
+    "cypress/no-assigning-return-values": "error",
+    "cypress/no-unnecessary-waiting": "error",
+    "cypress/assertion-before-screenshot": "warn",
+    "no-unused-expressions": 0,
+    "chai-friendly/no-unused-expressions": 2,
+    "no-unexpected-multiline": "error",
+    "no-unreachable": "error",
+    "semi":"error",
+    "no-var":"error"
+  },
+  "env": {
+    "cypress/globals": true
+  }
+}

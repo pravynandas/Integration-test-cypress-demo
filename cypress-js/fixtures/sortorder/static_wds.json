@@ -1,0 +1,136 @@
+{
+    "response": {
+        "td_family_codes": [
+            {
+                "code": "AF",
+                "withdrawal_order_number": 2
+            },
+            {
+                "code": "AM",
+                "withdrawal_order_number": 1
+            },
+            {
+                "code": "BR",
+                "withdrawal_order_number": 3
+            },
+            {
+                "code": "JP",
+                "withdrawal_order_number": 7
+            },
+            {
+                "code": "MA",
+                "withdrawal_order_number": 9
+            },
+            {
+                "code": "MC",
+                "withdrawal_order_number": 10
+            },
+            {
+                "code": "MF",
+                "withdrawal_order_number": 8
+            },
+            {
+                "code": "MM",
+                "withdrawal_order_number": 11
+            },
+            {
+                "code": "RC",
+                "withdrawal_order_number": 6
+            },
+            {
+                "code": "RL",
+                "withdrawal_order_number": 4
+            },
+            {
+                "code": "RM",
+                "withdrawal_order_number": 5
+            },
+            {
+                "code": "SS",
+                "withdrawal_order_number": 12
+            },
+            {
+                "code": "TC",
+                "withdrawal_order_number": 14
+            },
+            {
+                "code": "TR",
+                "withdrawal_order_number": 13
+            },
+            {
+                "code": "VG",
+                "withdrawal_order_number": 15
+            }
+        ],
+        "tr_family_codes": [
+            {
+                "code": "LM",
+                "withdrawal_order_number": 3
+            },
+            {
+                "code": "LR",
+                "withdrawal_order_number": 1
+            },
+            {
+                "code": "LS",
+                "withdrawal_order_number": 4
+            },
+            {
+                "code": "LV",
+                "withdrawal_order_number": 2
+            }
+        ],
+        "categories": [
+            {
+                "picklist_id": 113,
+                "name": "Guaranteed Accounts",
+                "withdrawal_order_number": 8
+            },
+            {
+                "picklist_id": 138,
+                "name": "G.I.F.L V1&2",
+                "withdrawal_order_number": 9
+            },
+            {
+                "picklist_id": 395,
+                "name": "TARGET RISK",
+                "withdrawal_order_number": 7
+            },
+            {
+                "picklist_id": 396,
+                "name": "TARGET DATE",
+                "withdrawal_order_number": 6
+            },
+            {
+                "picklist_id": 398,
+                "name": "AGGRESSIVE GROWTH",
+                "withdrawal_order_number": 5
+            },
+            {
+                "picklist_id": 399,
+                "name": "GROWTH",
+                "withdrawal_order_number": 4
+            },
+            {
+                "picklist_id": 400,
+                "name": "GROWTH & INCOME",
+                "withdrawal_order_number": 3
+            },
+            {
+                "picklist_id": 401,
+                "name": "INCOME",
+                "withdrawal_order_number": 2
+            },
+            {
+                "picklist_id": 402,
+                "name": "CONSERVATIVE",
+                "withdrawal_order_number": 1
+            },
+            {
+                "picklist_id": 480,
+                "name": "G.I.F.L V3",
+                "withdrawal_order_number": 10
+            }
+        ]
+    }
+}

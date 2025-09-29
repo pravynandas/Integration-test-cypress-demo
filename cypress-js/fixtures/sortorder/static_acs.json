@@ -1,0 +1,156 @@
+{
+    "response": {
+        "categories": [
+            {
+                "picklist_id": 113,
+                "name": "Guaranteed Accounts",
+                "order_number": 30
+            },
+            {
+                "picklist_id": 114,
+                "name": "Balanced",
+                "order_number": 16
+            },
+            {
+                "picklist_id": 115,
+                "name": "Large Cap Value",
+                "order_number": 2
+            },
+            {
+                "picklist_id": 116,
+                "name": "Global Long Term Fixed Income",
+                "order_number": 29
+            },
+            {
+                "picklist_id": 117,
+                "name": "Low Quality Intermediate Term Fixed Income",
+                "order_number": 25
+            },
+            {
+                "picklist_id": 118,
+                "name": "Large Cap Growth",
+                "order_number": 4
+            },
+            {
+                "picklist_id": 119,
+                "name": "Medium Quality Intermediate Term Fixed Income",
+                "order_number": 24
+            },
+            {
+                "picklist_id": 120,
+                "name": "International/Global Growth",
+                "order_number": 13
+            },
+            {
+                "picklist_id": 121,
+                "name": "Small Cap Value",
+                "order_number": 8
+            },
+            {
+                "picklist_id": 122,
+                "name": "Target Date",
+                "order_number": 17
+            },
+            {
+                "picklist_id": 123,
+                "name": "Specialty",
+                "order_number": 14
+            },
+            {
+                "picklist_id": 124,
+                "name": "Large Cap Blend",
+                "order_number": 3
+            },
+            {
+                "picklist_id": 125,
+                "name": "High Quality Intermediate Term Fixed Income",
+                "order_number": 23
+            },
+            {
+                "picklist_id": 126,
+                "name": "International/Global Blend",
+                "order_number": 12
+            },
+            {
+                "picklist_id": 127,
+                "name": "Target Risk",
+                "order_number": 18
+            },
+            {
+                "picklist_id": 128,
+                "name": "Mid Cap Value",
+                "order_number": 5
+            },
+            {
+                "picklist_id": 129,
+                "name": "Mid Cap Growth",
+                "order_number": 7
+            },
+            {
+                "picklist_id": 130,
+                "name": "Sector",
+                "order_number": 15
+            },
+            {
+                "picklist_id": 131,
+                "name": "Small Cap Growth",
+                "order_number": 10
+            },
+            {
+                "picklist_id": 132,
+                "name": "Low Quality Short Term Fixed Income",
+                "order_number": 21
+            },
+            {
+                "picklist_id": 133,
+                "name": "Mid Cap Blend",
+                "order_number": 6
+            },
+            {
+                "picklist_id": 134,
+                "name": "High Quality Short Term Fixed Income",
+                "order_number": 19
+            },
+            {
+                "picklist_id": 135,
+                "name": "International/Global Value",
+                "order_number": 11
+            },
+            {
+                "picklist_id": 136,
+                "name": "Medium Quality Short Term Fixed Income",
+                "order_number": 20
+            },
+            {
+                "picklist_id": 137,
+                "name": "Global Intermediate Term Fixed Income",
+                "order_number": 26
+            },
+            {
+                "picklist_id": 139,
+                "name": "Small Cap Blend",
+                "order_number": 9
+            },
+            {
+                "picklist_id": 140,
+                "name": "High Quality Long Term Fixed Income",
+                "order_number": 27
+            },
+            {
+                "picklist_id": 141,
+                "name": "Global Short Term Fixed Income",
+                "order_number": 22
+            },
+            {
+                "picklist_id": 142,
+                "name": "Medium Quality Long Term Fixed Income",
+                "order_number": 28
+            },
+            {
+                "picklist_id": 480,
+                "name": "G.I.F.L V3",
+                "order_number": 1
+            }
+        ]
+    }
+}

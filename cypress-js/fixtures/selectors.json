@@ -1,0 +1,40 @@
+{
+    "tag" : "data-cy",
+    "Sidebar": {
+        "menuButton": "Sandwitch button on top of the page",
+        "masterLink": "Master Table",
+		"auditLink" : "Audit",
+		"archiveLink" : "Archive",
+		"picklistLink" : "Picklist",
+		"addLink" : "Add Fund",
+		"releaseLink" : "Releases"
+    },
+    "Fund (Home page)" : {
+        "ddFundSelectRelease" : "Select Release drop-down"
+    },
+    "Add Fund": {
+        "btnAddFundBack"    : "NEXT",
+        "btnAddFundNext"    : "BACK",
+        "btnAddFundPage1"   : "(1) Core",
+        "btnAddFundPage2"   : "(2) Admin",
+        "btnAddFundPage3"   : "(3) Approvals and Distribution",
+        "btnAddFundPage4"   : "(4) Finance",
+        "btnAddFundPage5"   : "(5) Categorization and Spanish",
+        "btnAddFundPage6"   : "(6) Summary"
+    },
+    "Releases": {
+        "btnAddNewRelease" : "Create New Release",
+        "mdlCreateNewReleaseGrid" : "Create -> Form",
+        "mdlCreateNewReleaseActions" : "Create -> Buttons",
+        "mdlCreateNewReleaseActionCancel" : "Create -> Buttons -> Cancel",
+        "mdlCreateNewReleaseActionSubmit" : "Create -> Buttons -> Submit",
+        "mdlUpdateReleaseGrid" : "Create -> Form",
+        "mdlUpdateReleaseActions" : "Create -> Buttons",
+        "mdlUpdateReleaseActionCancel" : "Create -> Buttons -> Cancel",
+        "mdlUpdateReleaseActionUpdate" : "Create -> Buttons -> Update",
+        "mdlDeleteReleaseGrid" : "Create -> Form",
+        "mdlDeleteReleaseActions" : "Create -> Buttons",
+        "mdlDeleteReleaseActionCancel" : "Create -> Buttons -> Cancel",
+        "mdlDeleteReleaseActionDelete" : "Create -> Buttons -> Delete"
+    }
+}

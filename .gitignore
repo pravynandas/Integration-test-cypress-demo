@@ -1,0 +1,21 @@
+/blog
+/RESTfulAPITutorial
+/api - Copy
+/app/public/pages
+firebase-debug.log
+api/firebase-debug.log
+node_modules
+deploy/.firebase/*.cache
+ui-debug.log
+/.history/
+.DS_Store
+db/
+batch/**/*.pdf
+batch/**/*.out
+batch/**/*.html
+.env*
+app/Dockerfile-build
+build
+
+# Stores extension settings
+.vscode

@@ -1,0 +1,14 @@
+{
+	"baseUrl": "http://dev-gumasta.codecubers.lab",
+	"watchForFileChanges": true,
+	"viewportWidth": 1080,
+	"viewportHeight": 940,
+	"browser": "chrome",
+	"testFiles": "**/*.spec.js",
+	"fixturesFolder": "cypress-js/fixtures",
+	"integrationFolder": "cypress-js/integration",
+	"screenshotsFolder": "cypress-js/screenshots",
+	"videosFolder": "cypress-js/videos",
+	"supportFile": "cypress-js/support",
+	"pluginsFile": "cypress-js/plugins"
+}

@@ -1,0 +1,52 @@
+{
+    "name": "app",
+    "version": "4.0.1",
+    "private": true,
+    "scripts": {
+        "cy:open": "cypress open",
+        "cy:openchrome": "cypress open --browser chrome",
+        "cy:run": "cypress run",
+        "cy:runchrome": "cypress run --browser chrome",
+        "cy:runNoRecord": "cypress run --config video=false",
+        "cy:runNoRecordSpec": "cypress run --config video=false --spec",
+        "cy:runNoRecordSpecAll": "cypress run --config video=false --headless --browser chrome --spec **/*.features",
+        "cy:all": "cypress run --config video=false --headless --browser chrome --spec **/*.features",
+        "cy:tags": "cypress-tags run",
+        "cy:tagsNeg": "cypress-tags run -e TAGS='not @foo and (@bar or @zap)'",
+        "cy:report1": "node cypress/plugins/generate-cucumber-report.js",
+        "cy:report2": "node cypress/plugins/generate-multiple-cucumber-report.js",
+        "cy:openJs": "cypress open --config-file=cypress-js.json"
+    },
+    "eslintConfig": {
+        "extends": "react-app"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "devDependencies": {
+        "add": "^2.0.6",
+        "cypress": "^13.16.0",
+        "cypress-cucumber-preprocessor": "^4.3.1",
+        "cypress-localstorage-commands": "^2.2.8",
+        "env-cmd": "^10.1.0"
+    },
+    "cypress-cucumber-preprocessor": {
+        "nonGlobalStepDefinitions": false,
+        "cucumberJson": {
+            "generate": false,
+            "outputFolder": "cypress/cucumber-json",
+            "filePrefix": "",
+            "fileSuffix": ".cucumber"
+        },
+        "step_definitions": "cypress/e2e"
+    }
+}
